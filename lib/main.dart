@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'theme/app_theme.dart';
 import 'screens/welcome_screen.dart';
 
+// Main entry point of the VEST fashion recommendation application.
 void main() {
   runApp(const VestApp());
 }
