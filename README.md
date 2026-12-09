@@ -17,3 +17,10 @@ The main objective of Vest is to make outfit selection easier by providing perso
 ## Development Status
 
 The Flutter onboarding prototype is implemented. Backend integration, recommendation improvements, and end-to-end testing are part of the project development plan.
+## System Workflow
+
+1. Collect user preferences through the onboarding interface.
+2. Consider skin tone, occasion, style, and budget.
+3. Process user inputs for personalized recommendations.
+4. Rank suitable fashion items based on user preferences.
+5. Display recommended outfits through the Flutter interface.
